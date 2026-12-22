@@ -3,7 +3,7 @@
 
 POR QUE EXISTE
 O OpenStatus cobre um endereço — o plano gratuito dá exatamente um monitor, e ele
-está no luckycat.ie, que é onde há caminho de dinheiro. Os outros cinco endereços
+está no luckycat.ie, que é onde há caminho de dinheiro. Os outros endereços
 públicos não tinham vigilância nenhuma: se o portfólio caísse na véspera de uma
 entrevista, ninguém saberia.
 
@@ -55,8 +55,6 @@ ALVOS = [
      "porque": "é o caminho de dinheiro do Lucky Cat"},
     {"nome": "Ownly (painel do dono)", "url": "https://luckycat.ie/template/ownly/", "espera": None,
      "porque": "é o painel que um restaurante usaria no dia a dia"},
-    {"nome": "SCPE (página do protocolo)", "url": "https://augbastos.github.io/scpe/", "espera": "SCPE",
-     "porque": "está linkada no README, no PyPI e na página do projeto"},
     {"nome": "Lucky Cat (site)", "url": "https://luckycat.ie/", "espera": None,
      "porque": "é o apex; o OpenStatus também cobre, daqui serve de segunda opinião"},
 ]
